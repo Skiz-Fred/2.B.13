@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="/CSS/style2.css">
+</head>
+<body>
+    <h1>Formulario de Informacion</h1>
+    <form action="/procesa.php" method="post">
+        <fieldset>
+        <legend>Sus datos</legend>
+        <p>
+            <label for="nombre">Nombre y apellidos:</label>
+            <input type="text" name="nombre y apellidos" id="nombre" maxlength="50" required>
+        </p>
+
+        <p>
+            <label for="passwd">Contraseña:</label>
+            <input type="password" maxlength="8" minlength="4" name="contraseña" id="passwd" required>
+        </p>
+
+        <p>
+            <label for="user">Usuario:</label>
+            <input type="text" name="usuario" id="user" value="anonimo" disabled>
+        </p>
+        <p>Nivel:</p>
+        <p><label for="prof">Profesional</label>
+            <input type="radio" name="nivel" id="prof">
+        </p>
+        <p>
+            <label for="Advanced">Avanzado</label>
+            <input type="radio" name="nivel" id="advanced" checked>
+        </p>
+        <p>
+            <label for="principiante">principiante</label>
+            <input type="radio" name="nivel" id="principiante">
+        </p>
+        </fieldset>
+        <p>
+            <label for="nacionalidad">Nacionalidad:</label>
+            <select name="nacionalidad" id="nacionalidad">
+                <option value="esp">España</option>
+                <option value="Uk">Reino Unido</option>
+                <option value="US">Estados Unidos</option>
+                <option value="CHN">China</option>
+                <option value="JPN">Japon</option>
+            </select>
+            <p>
+            <label for="Desp">Descripcion:</label>
+            <textarea name="Descripcion" id="descripcion" cols="35"rows="5">
+            </textarea>
+            <p>
+        <label for="des">Deseo recibir informacion sobre novedades y ofertas</label>
+        <input type="checkbox" name="desea" id="des" checked>
+    </p>
+        <p>
+        <label for="Dec">Declaro haber leido y aceptar las condiciones generales del programa y normativa sobre proteccion de datos</label>
+        <input type="checkbox" name="declaro" id="Dec">
+        </p>
+        </p>
+            <p>
+            <label for="foto">Adjuntar foto:</label>
+            <input type="file" name="foto" id="foto">
+        </p>
+    <p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar datos">
+    </p>
+    </form>
+</body>
+</html>
